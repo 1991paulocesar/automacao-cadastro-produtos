@@ -1,0 +1,65 @@
+"id_produto";"nome";"categoria";"quantidade";"valor";"vencimento";"id_fornecedor"
+1;café;alimento;100;6.5;"2026-12-04";1
+2;leite;alimento;200;4.5;"2027-08-05";1
+3;açúcar;alimento;500;3.0;"2028-09-07";1
+4;papel higiênico;higiene;120;35.0;"2100-01-01";3
+5;pasta de dente;higiene;120;10.9;"2100-01-01";3
+6;sabonete;higiene;150;2.99;"2100-01-01";3
+7;refrigerante;bebida;800;5.0;"2029-11-03";2
+8;whisky;bebida;1000;150.0;"2050-12-12";2
+9;água;bebida;500;3.0;"2035-07-08";2
+10;teclado;acessório de informática;100;49.99;"2100-01-01";4
+11;mouse;acessório de informática;100;29.5;"2100-01-01";5
+12;monitor;acessório de informática;100;115.0;"2100-01-01";6
+13;camisa;roupa;500;29.9;"2100-01-01";7
+14;calça;roupa;500;50.0;"2100-01-01";7
+15;blusa;roupa;500;120.0;"2100-01-01";8
+16;Pão de Forma Integral;alimento;200;8.5;"2025-11-01";34
+17;Biscoito Recheado Chocolate (Panco);alimento;300;6.2;"2026-06-15";9
+18;Biscoito Salgado (Panco);alimento;250;5.0;"2026-03-10";9
+19;Achocolatado em Pó;alimento;180;12.5;"2027-01-20";2
+20;Leite UHT Integral (Nestlé);alimento;400;4.8;"2026-08-05";2
+21;Iogurte Natural (Danone);alimento;210;3.9;"2025-12-12";5
+22;Margarina 500g (Bunge);alimento;220;7.3;"2026-09-09";12
+23;Farinha de Trigo Premium;alimento;340;4.1;"2028-02-02";11
+24;Macarrão Espaguete 1kg;alimento;500;4.5;"2027-07-07";11
+25;Azeitona em Conserva;alimento;90;9.99;"2028-08-08";11
+26;Salsicha Hot Dog (Sadia);alimento;150;7.8;"2025-10-30";3
+27;Frango Congelado 1kg (BRF);alimento;120;14.5;"2025-11-20";3
+28;Água Mineral com Gás (Crystal);bebida;400;3.5;"2035-07-08";9
+29;Água Mineral sem Gás (Crystal);bebida;500;3.0;"2036-05-05";9
+30;Refrigerante Cola 2L (PepsiCo);bebida;800;7.0;"2029-11-03";4
+31;Suco Natural 1L;bebida;150;6.5;"2026-06-06";5
+32;Cerveja Lata 350ml (Heineken);bebida;1000;6.0;"2026-10-10";6
+33;Whisky Reserva 700ml;bebida;60;180.0;"2050-12-12";6
+34;Sabonete em Barra (Natura);higiene;300;4.1;"2100-01-01";25
+35;Pasta Dental Colgate;higiene;250;9.5;"2100-01-01";22
+36;Papel Higiênico 12 rolos (Arauco);higiene;180;28.9;"2100-01-01";21
+37;Desinfetante 2L (Casa Limpeza);limpeza;200;12.0;"2030-01-01";38
+38;Detergente Líquido 500ml;limpeza;320;3.2;"2030-05-05";38
+39;Álcool Gel 70% 500ml;limpeza;220;9.0;"2028-09-09";40
+40;Teclado Mecânico Gamer (Cryer);acessório de informática;50;230.0;"2100-01-01";26
+41;Mouse Óptico USB (MouseTech);acessório de informática;80;49.9;"2100-01-01";27
+42;"Monitor 24\"" Full HD (MonitoresPro)";acessório de informática;40;720.0;"2100-01-01";28
+43;Capa para Celular TelaTec;acessório de informática;300;39.99;"2100-01-01";42
+44;Camisa Polo Casual;roupa;250;79.9;"2100-01-01";29
+45;Calça Jeans Masculina (Denim Co.);roupa;200;149.9;"2100-01-01";30
+46;Blusa de Frio Feminina;roupa;150;189.9;"2100-01-01";31
+47;Tênis Esportivo (Alpargatas);roupa;120;249.9;"2100-01-01";8
+48;Ração para Cães 15kg (PetFoods);pet;90;120.0;"2027-10-10";32
+49;Ração para Gatos 5kg (PetFoods);pet;110;45.0;"2027-08-08";32
+50;Sorvete Pote 2L (Gelato Brasil);alimento;80;28.0;"2026-05-01";36
+51;Papel A4 500fls (Arauco);outros;200;45.0;"2100-01-01";21
+52;Álcool Líquido 1L (Casa Limpeza);limpeza;180;6.5;"2029-09-09";38
+53;Biscoito Integral (Mondelez);alimento;230;7.25;"2026-02-02";13
+54;Molho de Tomate 340g;alimento;210;4.2;"2029-03-03";11
+55;Cerveja Long Neck Premium;bebida;300;8.5;"2027-07-07";6
+56;Bala/Doce Sortido (Cacau Show);alimento;500;2.5;"2028-08-08";11
+57;Caldo de Carne 300g (Açougue Sul);congelados;70;18.0;"2026-12-12";33
+58;Pão Francês (Padaria Pão Nosso);padaria;400;0.8;"2025-10-20";34
+59;Croissant (Bakery S/A);padaria;150;3.5;"2025-11-02";35
+60;Geladeira Portátil (ElectroParts);eletrodoméstico;20;899.9;"2100-01-01";37
+61;Óleo de Cozinha 900ml;alimento;320;10.5;"2027-04-04";12
+62;Leite em Pó 400g;alimento;140;19.9;"2028-06-06";41
+63;Fralda Infantil P (Brinquedos Kids);infantil;120;45.0;"2026-09-09";39
+64;Xampu 400ml (Johnson & Johnson);higiene;210;18.0;"2100-01-01";23
