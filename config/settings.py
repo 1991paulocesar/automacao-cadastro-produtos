@@ -9,7 +9,7 @@ Exemplos futuros:
 # ======================================================
 # Configurações gerais da automação
 
-LINK_SISTEMA = "https://product-manager-bb24ae.gitlab.io/"
+LINK_SISTEMA = "https://1991paulocesar.gitlab.io/product-manager"
 
 PAUSE_PADRAO = 0.03
 FAILSAFE_ATIVO = True
