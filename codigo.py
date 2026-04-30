@@ -7,7 +7,6 @@ import pyautogui
 from config.settings import PAUSE_PADRAO, FAILSAFE_ATIVO
 
 from automation.browser import abrir_navegador
-from automation.login import realizar_login
 from automation.cadastro import cadastrar_produtos
 
 
@@ -22,7 +21,6 @@ def main():
 
     # Fluxo da automação
     abrir_navegador()
-    realizar_login()
     cadastrar_produtos()
 
 

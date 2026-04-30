@@ -1,65 +1,65 @@
 codigo,marca,tipo,categoria,preco_unitario,custo,quantidade,vencimento,obs
-PRD001,Marca Própria,Grão Moído,alimento,6.50,3.90,100,2026-12-04,Produto campeão de vendas na categoria café
-PRD002,Marca Própria,Integral,alimento,4.50,2.70,200,2027-08-05,
-PRD003,Marca Própria,Refinado 1kg,alimento,3.00,1.80,500,2028-09-07,Alta rotatividade — manter estoque elevado
-PRD004,Marca Própria,Folha Dupla,higiene,35.00,21.00,120,2100-01-01,
-PRD005,Marca Própria,Menta 90g,higiene,10.90,6.54,120,2100-01-01,
-PRD006,Marca Própria,Lavanda 90g,higiene,2.99,1.79,150,2100-01-01,Produto com alta saída em finais de semana
-PRD007,Marca Própria,2L Garrafa,bebida,5.00,3.00,800,2029-11-03,
-PRD008,Marca Própria,12 Anos 700ml,bebida,150.00,90.00,1000,2050-12-12,Produto premium — verificar armazenamento adequado
-PRD009,Marca Própria,500ml sem Gás,bebida,3.00,1.80,500,2035-07-08,
-PRD010,Marca Própria,USB ABNT2,acessório de informática,49.99,29.99,100,2100-01-01,Compatível com Windows e Linux
-PRD011,Marca Própria,Óptico 1000DPI,acessório de informática,29.50,17.70,100,2100-01-01,
-PRD012,Marca Própria,LED 21 pol,acessório de informática,115.00,69.00,100,2100-01-01,Garantia de 12 meses inclusa
-PRD013,Marca Própria,Manga Curta M,roupa,29.90,17.94,500,2100-01-01,
-PRD014,Marca Própria,Jeans Slim 42,roupa,50.00,30.00,500,2100-01-01,
-PRD015,Marca Própria,Moletom P,roupa,120.00,72.00,500,2100-01-01,Lançamento coleção inverno 2025
+PRD001,Marca Propria,Grao Moido,alimento,6.50,3.90,100,2026-12-04,Produto campeao de vendas na categoria cafe
+PRD002,Marca Propria,Integral,alimento,4.50,2.70,200,2027-08-05,
+PRD003,Marca Propria,Refinado 1kg,alimento,3.00,1.80,500,2028-09-07,Alta rotatividade — manter estoque elevado
+PRD004,Marca Propria,Folha Dupla,higiene,35.00,21.00,120,2100-01-01,
+PRD005,Marca Propria,Menta 90g,higiene,10.90,6.54,120,2100-01-01,
+PRD006,Marca Propria,Lavanda 90g,higiene,2.99,1.79,150,2100-01-01,Produto com alta saida em finais de semana
+PRD007,Marca Propria,2L Garrafa,bebida,5.00,3.00,800,2029-11-03,
+PRD008,Marca Propria,12 Anos 700ml,bebida,150.00,90.00,1000,2050-12-12,Produto premium — verificar armazenamento adequado
+PRD009,Marca Propria,500ml sem Gas,bebida,3.00,1.80,500,2035-07-08,
+PRD010,Marca Propria,USB ABNT2,acessorio de informatica,49.99,29.99,100,2100-01-01,Compativel com Windows e Linux
+PRD011,Marca Propria,optico 1000DPI,acessorio de informatica,29.50,17.70,100,2100-01-01,
+PRD012,Marca Propria,LED 21 pol,acessorio de informatica,115.00,69.00,100,2100-01-01,Garantia de 12 meses inclusa
+PRD013,Marca Propria,Manga Curta M,roupa,29.90,17.94,500,2100-01-01,
+PRD014,Marca Propria,Jeans Slim 42,roupa,50.00,30.00,500,2100-01-01,
+PRD015,Marca Propria,Moletom P,roupa,120.00,72.00,500,2100-01-01,Lancamento colecao inverno 2025
 PRD016,Panco,Integral 500g,alimento,8.50,5.10,200,2025-11-01,
-PRD017,Panco,Chocolate 130g,alimento,6.20,3.72,300,2026-06-15,Produto infantil — posicionar na altura das crianças
+PRD017,Panco,Chocolate 130g,alimento,6.20,3.72,300,2026-06-15,Produto infantil — posicionar na altura das criancas
 PRD018,Panco,Cream Cracker 200g,alimento,5.00,3.00,250,2026-03-10,
-PRD019,Nestlé,Nescau 400g,alimento,12.50,7.50,180,2027-01-20,
-PRD020,Nestlé,UHT 1L,alimento,4.80,2.88,400,2026-08-05,Verificar data de validade a cada reposição
+PRD019,Nestle,Nescau 400g,alimento,12.50,7.50,180,2027-01-20,
+PRD020,Nestle,UHT 1L,alimento,4.80,2.88,400,2026-08-05,Verificar data de validade a cada reposicao
 PRD021,Danone,Natural 170g,alimento,3.90,2.34,210,2025-12-12,
-PRD022,Bunge,Qualy 500g,alimento,7.30,4.38,220,2026-09-09,Manter refrigerado após abertura
-PRD023,Marca Própria,Trigo Tipo 1,alimento,4.10,2.46,340,2028-02-02,
-PRD024,Marca Própria,Espaguete 500g,alimento,4.50,2.70,500,2027-07-07,
-PRD025,Marca Própria,Verde 200g,alimento,9.99,5.99,90,2028-08-08,Produto importado — verificar disponibilidade
+PRD022,Bunge,Qualy 500g,alimento,7.30,4.38,220,2026-09-09,Manter refrigerado apos abertura
+PRD023,Marca Propria,Trigo Tipo 1,alimento,4.10,2.46,340,2028-02-02,
+PRD024,Marca Propria,Espaguete 500g,alimento,4.50,2.70,500,2027-07-07,
+PRD025,Marca Propria,Verde 200g,alimento,9.99,5.99,90,2028-08-08,Produto importado — verificar disponibilidade
 PRD026,Sadia,Hot Dog 500g,alimento,7.80,4.68,150,2025-10-30,
 PRD027,BRF,Inteiro Congelado,alimento,14.50,8.70,120,2025-11-20,Armazenar a -18°C
-PRD028,Crystal,com Gás 500ml,bebida,3.50,2.10,400,2035-07-08,
-PRD029,Crystal,sem Gás 500ml,bebida,3.00,1.80,500,2036-05-05,
-PRD030,PepsiCo,Cola 2L,bebida,7.00,4.20,800,2029-11-03,Produto sazonal — vendas sobem no verão
-PRD031,Marca Própria,Laranja 1L,bebida,6.50,3.90,150,2026-06-06,
+PRD028,Crystal,com Gas 500ml,bebida,3.50,2.10,400,2035-07-08,
+PRD029,Crystal,sem Gas 500ml,bebida,3.00,1.80,500,2036-05-05,
+PRD030,PepsiCo,Cola 2L,bebida,7.00,4.20,800,2029-11-03,Produto sazonal — vendas sobem no verao
+PRD031,Marca Propria,Laranja 1L,bebida,6.50,3.90,150,2026-06-06,
 PRD032,Heineken,Lata 350ml,bebida,6.00,3.60,1000,2026-10-10,
-PRD033,Marca Própria,Escocês 700ml,bebida,180.00,108.00,60,2050-12-12,Produto de alto giro em datas comemorativas
+PRD033,Marca Propria,Escoces 700ml,bebida,180.00,108.00,60,2050-12-12,Produto de alto giro em datas comemorativas
 PRD034,Natura,Erva-Doce 90g,higiene,4.10,2.46,300,2100-01-01,
-PRD035,Colgate,Tripla Ação 90g,higiene,9.50,5.70,250,2100-01-01,
+PRD035,Colgate,Tripla Acao 90g,higiene,9.50,5.70,250,2100-01-01,
 PRD036,Arauco,12 Rolos Folha Dupla,higiene,28.90,17.34,180,2100-01-01,Produto de alta rotatividade
 PRD037,Casa Limpeza,Pinho 2L,limpeza,12.00,7.20,200,2030-01-01,
 PRD038,Casa Limpeza,Neutro 500ml,limpeza,3.20,1.92,320,2030-05-05,
-PRD039,Marca Própria,70% INPM 500ml,limpeza,9.00,5.40,220,2028-09-09,Produto essencial — nunca deixar em falta
-PRD040,Cryer,Switch Blue Abnt2,acessório de informática,230.00,138.00,50,2100-01-01,
-PRD041,MouseTech,Sem Fio 1600DPI,acessório de informática,49.90,29.94,80,2100-01-01,
-PRD042,MonitoresPro,Full HD HDMI,acessório de informática,720.00,432.00,40,2100-01-01,Produto de maior margem da categoria
-PRD043,TelaTec,Silicone Transparente,acessório de informática,39.99,23.99,300,2100-01-01,
-PRD044,Marca Própria,Polo Algodão GG,roupa,79.90,47.94,250,2100-01-01,
+PRD039,Marca Propria,70% INPM 500ml,limpeza,9.00,5.40,220,2028-09-09,Produto essencial — nunca deixar em falta
+PRD040,Cryer,Switch Blue Abnt2,acessorio de informatica,230.00,138.00,50,2100-01-01,
+PRD041,MouseTech,Sem Fio 1600DPI,acessorio de informatica,49.90,29.94,80,2100-01-01,
+PRD042,MonitoresPro,Full HD HDMI,acessorio de informatica,720.00,432.00,40,2100-01-01,Produto de maior margem da categoria
+PRD043,TelaTec,Silicone Transparente,acessorio de informatica,39.99,23.99,300,2100-01-01,
+PRD044,Marca Propria,Polo Algodao GG,roupa,79.90,47.94,250,2100-01-01,
 PRD045,Denim Co.,Skinny 44,roupa,149.90,89.94,200,2100-01-01,
-PRD046,Marca Própria,Tricô Feminino M,roupa,189.90,113.94,150,2100-01-01,Coleção exclusiva — estoque limitado
+PRD046,Marca Propria,Tricô Feminino M,roupa,189.90,113.94,150,2100-01-01,Colecao exclusiva — estoque limitado
 PRD047,Alpargatas,Corrida Masculino 42,roupa,249.90,149.94,120,2100-01-01,
-PRD048,PetFoods,Adulto Raças Grandes,pet,120.00,72.00,90,2027-10-10,Melhor margem da categoria pet
+PRD048,PetFoods,Adulto Racas Grandes,pet,120.00,72.00,90,2027-10-10,Melhor margem da categoria pet
 PRD049,PetFoods,Adulto Castrado,pet,45.00,27.00,110,2027-08-08,
 PRD050,Gelato Brasil,Creme 2L,alimento,28.00,16.80,80,2026-05-01,Manter em freezer a -12°C
 PRD051,Arauco,Sulfite 75g/m²,outros,45.00,27.00,200,2100-01-01,
 PRD052,Casa Limpeza,96% 1L,limpeza,6.50,3.90,180,2029-09-09,
 PRD053,Mondelez,Aveia e Mel 200g,alimento,7.25,4.35,230,2026-02-02,
-PRD054,Marca Própria,Tradicional 340g,alimento,4.20,2.52,210,2029-03-03,
-PRD055,Heineken,Long Neck 330ml,bebida,8.50,5.10,300,2027-07-07,Alta saída em fins de semana
+PRD054,Marca Propria,Tradicional 340g,alimento,4.20,2.52,210,2029-03-03,
+PRD055,Heineken,Long Neck 330ml,bebida,8.50,5.10,300,2027-07-07,Alta saida em fins de semana
 PRD056,Cacau Show,Mix 500g,alimento,2.50,1.50,500,2028-08-08,
-PRD057,Açougue Sul,Bovino 300g,congelados,18.00,10.80,70,2026-12-12,Manter em freezer — produto perecível
-PRD058,Pão Nosso,Francês 50g,padaria,0.80,0.48,400,2025-10-20,
+PRD057,Acougue Sul,Bovino 300g,congelados,18.00,10.80,70,2026-12-12,Manter em freezer — produto perecivel
+PRD058,Pao Nosso,Frances 50g,padaria,0.80,0.48,400,2025-10-20,
 PRD059,Bakery,Manteiga 80g,padaria,3.50,2.10,150,2025-11-02,Produto artesanal — validade curta
-PRD060,ElectroParts,Mini 12V 35L,eletrodoméstico,899.90,539.94,20,2100-01-01,Produto de alto valor — verificar seguro
-PRD061,Marca Própria,Soja 900ml,alimento,10.50,6.30,320,2027-04-04,
-PRD062,Marca Própria,Integral 400g,alimento,19.90,11.94,140,2028-06-06,
-PRD063,Brinquedos Kids,Descartável P c/40,infantil,45.00,27.00,120,2026-09-09,Produto de alta demanda — reposição semanal
+PRD060,ElectroParts,Mini 12V 35L,eletrodomestico,899.90,539.94,20,2100-01-01,Produto de alto valor — verificar seguro
+PRD061,Marca Propria,Soja 900ml,alimento,10.50,6.30,320,2027-04-04,
+PRD062,Marca Propria,Integral 400g,alimento,19.90,11.94,140,2028-06-06,
+PRD063,Brinquedos Kids,Descartavel P c/40,infantil,45.00,27.00,120,2026-09-09,Produto de alta demanda — reposicao semanal
 PRD064,Johnson & Johnson,Hidratante 400ml,higiene,18.00,10.80,210,2100-01-01,

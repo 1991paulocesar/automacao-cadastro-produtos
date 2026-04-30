@@ -25,10 +25,17 @@ def cadastrar_produtos():
         escrever(tabela.loc[linha, "categoria"])
         pressionar("tab")
 
+        escrever(tabela.loc[linha, "vencimento"])
+        pressionar("tab")
+        pressionar("tab")
+
         escrever(tabela.loc[linha, "preco_unitario"])
         pressionar("tab")
 
         escrever(tabela.loc[linha, "custo"])
+        pressionar("tab")
+
+        escrever(tabela.loc[linha, "quantidade"])
         pressionar("tab")
 
         obs = str(tabela.loc[linha, "obs"])
