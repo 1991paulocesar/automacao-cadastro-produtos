@@ -20,3 +20,5 @@ Thumbs.db
 .idea/
 
 cat .gitignore.venv/
+.venv/
+__pycache__/
