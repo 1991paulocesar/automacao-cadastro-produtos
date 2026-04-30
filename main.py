@@ -1,16 +1,15 @@
 """
-Ponto de entrada da automação de cadastro de produtos.
+Ponto de entrada da automacao de cadastro de produtos.
 
 Fluxo geral:
-1. Configurar ambiente
-2. Abrir navegador
-3. Realizar login
-4. Carregar base de produtos
-5. Executar cadastro automático
+1. Configurar ambiente (PAUSE e FAILSAFE)
+2. Abrir navegador com o sistema ProductManager
+3. Carregar base de produtos do CSV
+4. Executar cadastro automatico de todos os produtos
 """
 
 # =====================================================
-# IMPORTAÇÃO DO CÓDIGO PRINCIPAL
+# IMPORTACAO DO CODIGO PRINCIPAL
 
 from codigo import main
 

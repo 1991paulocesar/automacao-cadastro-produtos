@@ -1,24 +1,26 @@
 # Ambiente virtual
+.venv/
 venv/
-.env/
 
 # Cache Python
 __pycache__/
 *.pyc
 *.pyo
+*.pyd
 
-# Sistema
-.DS_Store
-Thumbs.db
-
-# Logs e temporários
-*.log
-*.tmp
-
-# IDEs
+# Editor
 .vscode/
 .idea/
+*.code-workspace
 
-cat .gitignore.venv/
-.venv/
-__pycache__/
+# Power BI temporarios
+*.pbix.lock
+~$*.pbix
+
+# Dados brutos / backups
+data/raw/
+*.bak
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
