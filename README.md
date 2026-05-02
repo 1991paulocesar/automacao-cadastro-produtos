@@ -259,13 +259,3 @@ Este projeto faz parte de um portfólio integrado:
 | **Dashboard Comercial** | SQL · Power BI · DBeaver | [Ver repositório](https://gitlab.com/1991paulocesar/Projeto-de-Power-Bi) |
 | **ProductManager (sistema web)** | HTML · CSS · JavaScript | [Ver ao vivo](https://1991paulocesar.gitlab.io/product-manager) |
 | **Automação de Cadastro** | Python · PyAutoGUI · Pandas | Este repositório |
-
----
-
-## 📝 Sobre o Projeto
-
-Este projeto foi desenvolvido **100% do zero** por **Paulo César** — desde o sistema web de destino (ProductManager) até a automação em Python. Todo o código, arquitetura e dados são de autoria própria, parte do portfólio de transição de carreira para a área de dados e tecnologia.
-
----
-
-*Desenvolvido por [Paulo César](https://www.linkedin.com/in/paulocesar1991/) ☕*
