@@ -6,6 +6,7 @@
 ![Pandas](https://img.shields.io/badge/pandas-dados-green)
 ![Site Próprio](https://img.shields.io/badge/sistema-site_próprio-purple)
 ![License](https://img.shields.io/badge/license-MIT-lightgrey)
+![Dashboard ProductManager](./assets/preview.png)
 
 > Automação de ponta a ponta desenvolvida **100% do zero** em Python com **PyAutoGUI** — desde o sistema web próprio até o cadastro automático de produtos via CSV. Projeto de portfólio autoral com arquitetura modular, sistema web próprio hospedado e performance otimizada.
 
