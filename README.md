@@ -6,7 +6,6 @@
 ![Pandas](https://img.shields.io/badge/pandas-dados-green)
 ![Site Próprio](https://img.shields.io/badge/sistema-site_próprio-purple)
 ![License](https://img.shields.io/badge/license-MIT-lightgrey)
-![Dashboard ProductManager](./assets/preview.png)
 
 > Automação de ponta a ponta desenvolvida **100% do zero** em Python com **PyAutoGUI** — desde o sistema web próprio até o cadastro automático de produtos via CSV. Projeto de portfólio autoral com arquitetura modular, sistema web próprio hospedado e performance otimizada.
 
@@ -41,6 +40,8 @@ produtos.csv  →  Python (PyAutoGUI)  →  Sistema Web Próprio (ProductManager
 O **sistema de destino foi desenvolvido do zero** como parte do portfólio — tornando o projeto completamente autoral e independente de plataformas externas.
 
 🔗 **[Acesse o ProductManager ao vivo](https://1991paulocesar.gitlab.io/product-manager)**
+
+![Dashboard ProductManager](./assets/preview.png)
 
 O sistema foi construído em HTML/CSS/JavaScript puro e inclui:
 - Formulário completo de cadastro de produtos
@@ -79,6 +80,9 @@ flowchart TD
 automacao-cadastro-produtos/
 ├── main.py                     # Ponto de entrada da aplicação
 ├── codigo.py                   # Orquestrador principal do fluxo
+│
+├── assets/
+│   └── preview.png             # Screenshot do sistema em execução
 │
 ├── automation/                 # Módulos de automação
 │   ├── browser.py              # Abertura do navegador
