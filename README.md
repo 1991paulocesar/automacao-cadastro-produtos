@@ -172,19 +172,23 @@ python scripts/teste_tela.py
 > Se o resultado for diferente de `Size(width=1920, height=1080)`, siga para o passo 6. Caso contrário, pule direto para o passo 7.
 
 ### 6. Remapear as coordenadas (se necessário)
-
+ 
 Abra o sistema no navegador: [https://1991paulocesar.gitlab.io/product-manager](https://1991paulocesar.gitlab.io/product-manager)
-
+ 
+> ⚠️ **Atenção — Barra de Favoritos do Chrome:** as coordenadas deste projeto foram capturadas com a **barra de favoritos oculta**. Se a sua barra estiver visível, os campos do formulário estarão deslocados verticalmente e a automação vai errar os cliques. Você tem duas opções:
+> - **Opção A (recomendada):** oculte a barra de favoritos antes de executar — `Ctrl+Shift+B` no Windows/Linux ou `Cmd+Shift+B` no macOS.
+> - **Opção B:** mantenha a barra visível, mas recapture todas as coordenadas com o `auxiliar_posicao.py` e atualize o `config/positions.py`.
+ 
 Deixe o navegador **maximizado** e rode o script auxiliar para cada campo:
-
+ 
 ```bash
 python scripts/auxiliar_posicao.py
 ```
-
+ 
 > O script aguarda **5 segundos** — posicione o mouse no campo desejado e a posição `(x, y)` será exibida no terminal.
-
+ 
 Repita para cada campo e atualize o arquivo `config/positions.py`:
-
+ 
 ```python
 # Coordenadas na ordem do formulário
 CAMPO_CODIGO_PRODUTO = (x, y)   # Campo "Código do produto"
